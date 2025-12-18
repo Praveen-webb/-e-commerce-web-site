@@ -1,0 +1,2750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>mens shop</title>
+   <!-- bootstrap -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+   <!-- fafa -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <!-- jquery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<style>
+   .a{
+      height: 300px;
+      background-color: rgb(215, 214, 241);
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;    /* horizontal center */
+      align-items: center;      /* push text to bottom */
+      text-align: center;
+    }
+    .gallery img {
+     width: 150px;        /* fixed width */
+     height: 200px;       /* fixed height */
+     object-fit: cover;   /* crops image to fit without distortion*/
+     border-radius: 50%;  /* keeps them circular (optional) */
+     margin-top: 20px;
+    }
+    #d{
+      margin-top: 25px;
+    }
+    .menu{
+      position: sticky;
+    }
+    .mens,.boys{
+      display: none;
+      position: relative;
+       
+    }
+    /* .mens:target{
+        display: block;
+       } */
+    .menu{
+      position: sticky;
+       top: 0;
+       z-index: 1000;
+       background-color: white;
+    }   
+    #mens,#boys{
+      justify-content: space-evenly;
+    }
+    .card1{
+      margin-left: 800px;
+      margin-top: -700px;
+    }
+    #c,#c2,#c3,#c4,#c5,#c6,#c7,#c8,#c9,#c10,#c11,#c12,#c13,#c14,#c15,#c16,#form{
+      display: none;
+      position: relative;
+    }
+    form{
+      width: 400px;
+      margin-left: 600px;
+    }
+</style>
+<body>
+   
+  <!--menu  -->
+<div class="menu">
+   <ul class="nav justify-content-end">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="#" id="mhome">HOME</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" id="hmens" href="#mens">MENS</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" id="hboys" href="#boys">BOYS</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#"><i class="fa fa-shopping-cart" aria-hidden="true"></i>CART</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" id="horder" href="#form">ORDER</a>
+  </li>
+  </ul>
+</div>  
+
+<!-- head -->
+<div class="home" id="home">
+<div class="a">
+   <h3>Hello & Welcome!We're happy to have you here. Explore amazing collections at the best prices. </h3>
+</div>
+
+<!-- img round -->
+<div class="container gallery">
+  <div class="row">
+    <div class="col-2">
+      <img src="m1.jpg" class="img-fluid" alt="m1">
+    </div>
+    <div class="col-2">
+      <img src="m2.jpg" class="img-fluid" alt="m2">
+    </div>
+    <div class="col-2">
+      <img src="m4.jpg" class="img-fluid" alt="w1">
+    </div>
+    <div class="col-2">
+      <img src="m3.jpg" class="img-fluid" alt="w2">
+    </div>
+    <div class="col-2">
+      <img src="m5.jpg" class="img-fluid" alt="m3">
+    </div>
+    <div class="col-2">
+      <img src="m11.jpg" class="img-fluid" alt="w3">
+    </div>
+  </div>
+</div>
+
+
+<!-- cards -->
+<div class="d-flex justify-content-evenly flex-wrap  "  id="d">
+
+<div class="card shadow p-3 mb-5 bg-body rounded col-2" style="width: 18rem;">
+  <img src="m4.jpg" class="card-img-top img-fluid" alt="product">
+  <div class="card-body">
+    <h5 class="card-title">Formal<h6>Rs:400.00</h6></h5>
+    <a href="#c2" class="btn btn-primary" id="rc2">Buy now</a>
+  </div>
+</div>
+<div class="card shadow p-3 mb-5 bg-body rounded col-2" style="width: 18rem;">
+  <img src="m3.jpg" style="height: 340px;" class="card-img-top img-fluid" alt="product">
+  <div class="card-body">
+    <h5 class="card-title">T-Shirt<h6>Rs:600.00</h6></h5>
+    <a href="#c10" class="btn btn-primary" id="rc10">Buy now</a>
+  </div>
+</div>
+<div class="card shadow p-3 mb-5 bg-body rounded col-2" style="width: 18rem;">
+  <img src="m5.jpg" class="card-img-top img-fluid" alt="product">
+  <div class="card-body">
+    <h5 class="card-title">T-Shirt<h6>Rs:310.00</h6></h5>
+    <a href="#c3" class="btn btn-primary" id="rc3">Buy now</a>
+  </div>
+</div>
+<div class="card shadow p-3 mb-5 bg-body rounded col-2" style="width: 18rem;">
+  <img src="m10.jpg" class="card-img-top img-fluid" alt="product">
+  <div class="card-body">
+    <h5 class="card-title">Shirt<h6>Rs:350.00</h6></h5>
+    <a href="#c8" class="btn btn-primary" id="rc8">Buy now</a>
+  </div>
+</div>
+
+
+
+
+<!-- about -->
+<div class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <h2>Shopping</h2><i class="fa fa-shopping-cart" aria-hidden="true"></i>
+    </div>
+    <div class="col-md-6">
+      <h3>About Our Store</h3>
+      <p>We offer high-quality clothing for men and boys at affordable prices. Our goal is to make shopping easy, enjoyable, and reliable for everyone.</p>
+    </div>
+  </div>
+</div>
+
+<!-- customer -->
+<div class="container my-5 text-center">
+  <h3>What Our Customers Say</h3>
+  <div class="row mt-4">
+    <div class="col-md-4">
+      <div class="card p-3">
+        <p>"Excellent quality and quick delivery!"</p>
+        <h6>- John Doe</h6>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-3">
+        <p>"I always find amazing deals here."</p>
+        <h6>- Jane Smith</h6>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-3">
+        <p>"Customer service is very helpful."</p>
+        <h6>- Alex Johnson</h6>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- shop by -->
+<div class="container my-5 text-center">
+  <h3>Shop category by</h3>
+  <div class="row justify-content-center">
+    
+    <div class="col-12 col-md-4 col-lg-2">
+      <div class="card">
+        <img src="m4.jpg" class="card-img-top" alt="BOYS" height="290px">
+        <div class="card-body mt-4">
+          <p class="card-text">Mens</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-4 col-lg-2">
+      <div class="card">
+        <img src="m3.jpg" class="card-img-top" alt="MENS">
+        <div class="card-body mt-4">
+          <p class="card-text">Boys</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-4 col-lg-2">
+      <div class="card">
+        <img src="m10.jpg" height="290px" class="card-img-top" alt="MENS">
+        <div class="card-body mt-4">
+          <p class="card-text">Mens</p>
+        </div>
+      </div>
+    </div>
+
+    
+  </div>
+</div>
+</div> 
+
+
+<!-- mens -->
+<div class="mens" id="mens"> 
+ <h1>Mens</h1>
+ 
+ <!-- row 1 -->
+<div class="d-flex justify-content-around">
+ <div class="card" style="width: 18rem;">
+  <img src="m1.jpg" style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Formal</h5>
+    <p class="card-text">Rs:400.00</p>
+    <a href="#c" class="btn btn-primary" id="rc">Buy now</a>
+  </div>
+ </div>
+  <div class="card" style="width: 18rem;">
+  <img src="m4.jpg"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Shirt</h5>
+    <p class="card-text">Rs:3500.00</p>
+    <a href="#c2" class="btn btn-primary" id="rc1">Buy now</a>
+  </div>
+</div>
+ <div class="card" style="width: 18rem;">
+  <img src="m5.jpg"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">T-Shirt</h5>
+    <p class="card-text">Rs:150.00</p>
+    <a href="#c3" class="btn btn-primary" id="rc3">Buy now</a>
+  </div>
+</div>
+ <div class="card" style="width: 18rem;">
+  <img src="m6.jpg"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Rs:300.00</p>
+    <a href="#c4" class="btn btn-primary" id="rc4">Buy now</a>
+  </div>
+</div>
+</div><br><br>
+
+<!-- row 2 -->
+
+<div class="d-flex justify-content-around">
+ <div class="card" style="width: 18rem;">
+  <img src="m7.webp"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Rs:1150.00</p>
+    <a href="#c5" class="btn btn-primary" id="rc5">Buy now</a>
+  </div>
+ </div>
+  <div class="card" style="width: 18rem;">
+  <img src="m8.webp"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Rs:600.00</p>
+    <a href="#c6" class="btn btn-primary" id="rc6">Buy now</a>
+  </div>
+</div>
+ <div class="card" style="width: 18rem;">
+  <img src="m9.jpg"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Rs:655.00</p>
+    <a href="#c7" class="btn btn-primary" id="rc7">Buy now</a>
+  </div>
+</div>
+ <div class="card" style="width: 18rem;">
+  <img src="m10.jpg"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Rs:700.00</p>
+    <a href="#c8" class="btn btn-primary" id="rc8">Buy now</a>
+  </div>
+</div>
+</div>
+</div> 
+
+<!-- boys -->
+<div class="boys" id="boys"> 
+ <h1>Boys</h1>
+ 
+ <!-- row 1 -->
+<div class="d-flex justify-content-around">
+ <div class="card" style="width: 18rem;">
+  <img src="m2.jpg" style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Formal</h5>
+    <p class="card-text">Rs:400.00</p>
+    <a href="#c9" class="btn btn-primary" id="rc9">Buy now</a>
+  </div>
+ </div>
+  <div class="card" style="width: 18rem;">
+  <img src="m3.jpg"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Shirt</h5>
+    <p class="card-text">Rs:3500.00</p>
+    <a href="#c10" class="btn btn-primary" id="rc10">Buy now</a>
+  </div>
+</div>
+ <div class="card" style="width: 18rem;">
+  <img src="m11.jpg"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">T-Shirt</h5>
+    <p class="card-text">Rs:150.00</p>
+    <a href="#c11" class="btn btn-primary" id="rc11">Buy now</a>
+  </div>
+</div>
+ <div class="card" style="width: 18rem;">
+  <img src="m12.webp"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Rs:300.00</p>
+    <a href="#c12" class="btn btn-primary" id="rc12">Buy now</a>
+  </div>
+</div>
+</div><br><br>
+
+<!-- row 2 -->
+
+<div class="d-flex justify-content-around">
+ <div class="card" style="width: 18rem;">
+  <img src="m13.webp"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Rs:1150.00</p>
+    <a href="#c13" class="btn btn-primary" id="rc13">Buy now</a>
+  </div>
+ </div>
+  <div class="card" style="width: 18rem;">
+  <img src="m14.webp"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Rs:600.00</p>
+    <a href="#c14" class="btn btn-primary" id="rc14">Buy now</a>
+  </div>
+</div>
+ <div class="card" style="width: 18rem;">
+  <img src="m15.webp"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Rs:655.00</p>
+    <a href="#c15" class="btn btn-primary" id="rc15">Buy now</a>
+  </div>
+</div>
+ <div class="card" style="width: 18rem;">
+  <img src="m16.jpg"style="height: 380px;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Rs:700.00</p>
+    <a href="#c16" class="btn btn-primary" id="rc16">Buy now</a>
+  </div>
+</div>
+</div>
+</div> 
+
+<!-- card1 -->
+ <div id="c">
+ <div class="card" style="width: 18rem;margin-left: 350px;">
+  <img src="m1.jpg" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo1" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>CHKOKKO<br> Tweed Solid Coat For Men</h4>
+  <p>
+   <b> Special price</b><br>₹400   <del>₹850</del>  43%off<br>4.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 4.1</button><p>Excellent product. Fits well. Colour not exactly seen in picture. No alteration needed. Thank you CHKOKKO.</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+</div>
+
+
+<!-- card2 -->
+ <div id="c2">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m4.jpg" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo2" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>DEEMOON<br>Men Regular Fit Solid Button Down Collar Formal Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹350   <del>₹500</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card3 -->
+ <div id="c3">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m5.jpg" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo3" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card4 -->
+ <div id="c4">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m6.jpg" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo4" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card5 -->
+ <div id="c5">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m7.webp" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo5" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card6 -->
+ <div id="c6">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m8.webp" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo6" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card7 -->
+ <div id="c7">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m9.jpg" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo7" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card8 -->
+ <div id="c8">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m10.jpg" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo8" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- boys -->
+<!-- card9 -->
+ <div id="c9">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m2.jpg" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo9" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+
+
+
+<!-- card10 -->
+ <div id="c10">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m3.jpg" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo10" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card11 -->
+ <div id="c11">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m11.jpg" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo11" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card12 -->
+ <div id="c12">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m12.webp" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo12" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card13 -->
+ <div id="c13">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m13.webp" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo13" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card14 -->
+ <div id="c14">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m14.webp" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo14" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card15 -->
+ <div id="c15">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m15.webp" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo15" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+<!-- card16 -->
+<div id="c16">
+ <div class="card2" style="width: 18rem;margin-left: 350px;">
+  <img src="m16.jpg" class="card-img-top" alt="..." height="600">
+  <div class="card-body">
+  <a href="#" class="btn btn-primary"><i class="fa fa-shopping-cart" aria-hidden="true"></i>ADD TO CART</a><br><br>
+  <a href="#form" id="fo16" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>BUY NOW</a>
+  </div>
+</div>
+<div class="card1">
+  <h4>TOMMY HILFIGER  iiii<br>Men Solid Round Neck Cotton Blend Dark Blue T-Shirt</h4>
+  <p>
+   <b> Special price</b><br>₹150   <del>₹300</del>  33%off<br>3.147 ratings and 3 reviews
+  </p>
+  <hr>
+  <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Product Details
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">
+       <table class="table  table-borderless" >
+    
+  <tbody>
+    <tr>
+      <td>Brand</td>
+      <td>CHKOKKO</td>
+    </tr>
+    <tr>
+      <td>Color</td>
+      <td> Blue</td>
+    </tr>
+    <tr>
+      <td>Fabric</td>
+      <td>Tweed</td>
+    </tr>
+    <tr>
+      <td>Sleeve</td>
+      <td>Full Sleeve</td>
+    </tr>
+    <tr>
+      <td>Coat Type</td>
+      <td>Single Breasted</td>
+    </tr>
+    <tr>
+      <td>Collar </td>
+      <td>Notch collar</td>
+    </tr>
+    <tr>
+      <td>Pockets </td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Pattern </td>
+      <td>Solid</td>
+    </tr>
+    <tr>
+      <td>Closure </td>
+      <td>Button</td>
+    </tr>
+    <tr>
+      <td>Lining Type</td>
+      <td>Polyester</td>
+    </tr>
+    <tr>
+      <td>Water Resistant </td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Net Quantity</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Brand Color</td>
+      <td>Blue15</td>
+    </tr>
+    <tr>
+      <td>Fit</td>
+      <td>Regular</td>
+    </tr>
+    <tr>
+      <td>Size</td>
+      <td>M Regular</td>
+    </tr>
+    <tr>
+      <td>Ideal For</td>
+      <td>Men</td>
+    </tr>
+    <tr>
+      <td>Occasion</td>
+      <td>Casual</td>
+    </tr>
+  </tbody>
+</table>
+CHKOKKO brings to you comfortable, stylish and warm coat. This fashionable clothing for men is made of high quality fabric. It is highly breathable and keeps you warm.It can be an enduring clothing that is suitable for winter. It can be rolled up depending on your mood and comfort.This coat is a great addition for your wardrobe. It adds a cool and a dashing look when it is worn on attires like casuals and semi-formals. You can also pair them with your jeans or chinos for a fabulous look.</div>
+    </div>
+  </div>
+  
+  </div>
+  <hr> 
+ <div class="button">
+ Size : <abbr title="Chert 38 | Length 28.5 | Shoulder 16.5"> <button type="button" class="btn btn-light">S</button></abbr>         <abbr title="Chert 40 | Length 30 | Shoulder 17"> <button type="button" class="btn btn-light">M</button></abbr>          <abbr title="Chert 42 | Length 32 | Shoulder 20"><button type="button" class="btn btn-light">L</button></abbr>           <abbr title="Chert 44 | Length 34 | Shoulder 20"><button type="button" class="btn btn-light">XL</button></abbr>           <abbr title="Chert 46 | Length 36 | Shoulder 22"><button type="button" class="btn btn-light">XXL</button></abbr>
+</div> 
+ <p>Delivery by23 Dec, Tuesday?<br>if ordered before 8:59 PM</p>
+  <h3>Ratings & Reviews <button type="button" class="btn btn-info"><span> &#9733;</span> 4.2 </button> 47 ratings and 3 reviews</h3>
+  <div>
+  <button type="button" class="btn btn-info">&#9733; 5</button><p>Product is a very very gd qualityPrice according to much beautiful ❤️ Go for it guys</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Vadakkumkara</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 1</button><p>Not good quality 😢😢😢</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Saligao</p>
+   <hr>
+   <button type="button" class="btn btn-info">&#9733; 3.1</button><p>Color is not the same as picture 😔 and overall okay 👌</p>
+  <p>Mens Shop Customer Jul 2024</p>
+   <p><i class="fa fa-check-circle" aria-hidden="true"></i>Certified Buyer, Kolkata</p>
+   <hr>
+  </div>
+</div>
+</div>
+
+
+<!-- order -->
+<div id="form" class="f">
+<form class="needs-validation" novalidate>
+  <div class="mb-3">
+    <label for="firstName" class="form-label">First Name</label>
+    <input type="text" class="form-control" id="firstName" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="lastName" class="form-label">Last Name</label>
+    <input type="text" class="form-control" id="lastName" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="username" class="form-label">Phone Number</label>
+    <div class="input-group">
+      <span class="input-group-text"><i class="fa fa-phone" aria-hidden="true"></i></span>
+      <input type="text" class="form-control" id="username" placeholder="+91">
+    </div>
+  </div>
+
+  <div class="mb-3">
+    <label for="city" class="form-label">City</label>
+    <input type="text" class="form-control" id="city" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="state" class="form-label">State</label>
+    <select class="form-select" id="state" required>
+      <option value="" disabled selected>Choose...</option>
+        <option>Andhra Pradesh</option>
+  <option>Arunachal Pradesh</option>
+  <option>Assam</option>
+  <option>Bihar</option>
+  <option>Chhattisgarh</option>
+  <option>Goa</option>
+  <option>Gujarat</option>
+  <option>Haryana</option>
+  <option>Himachal Pradesh</option>
+  <option>Jharkhand</option>
+  <option>Karnataka</option>
+  <option>Kerala</option>
+  <option>Madhya Pradesh</option>
+  <option>Maharashtra</option>
+  <option>Manipur</option>
+  <option>Meghalaya</option>
+  <option>Mizoram</option>
+  <option>Nagaland</option>
+  <option>Odisha</option>
+  <option>Punjab</option>
+  <option>Rajasthan</option>
+  <option>Sikkim</option>
+  <option>Tamil Nadu</option>
+  <option>Telangana</option>
+  <option>Tripura</option>
+  <option>Uttar Pradesh</option>
+  <option>Uttarakhand</option>
+  <option>West Bengal</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label for="zip" class="form-label">Zip Code</label>
+    <input type="text" class="form-control" id="zip" required>
+  </div>
+  <div class="col-md-6">
+    <label for="validationDefault04" class="form-label">Quantity</label>
+    <select class="form-select" id="validationDefault04" required>
+      <option selected disabled value="">Choose...</option>
+      <option>1</option>
+      <option>2</option>
+      <option>3</option>
+      <option>4</option>
+      <option>5</option>
+      <option>6</option>
+    </select>
+    <div class="invalid-feedback">
+      Please select a state.
+    </div>
+  </div> <br> 
+  <button type="submit" class="btn btn-primary" id="submit" onclick="order()">Submit</button>
+  
+</form>
+</div>
+
+<!-- footer -->
+<footer class="bg-dark text-white py-4 mt-5">
+  <div class="container text-center">
+    <p>&copy; 2025 e_com. All rights reserved.</p>
+    <p>
+      <a href="#" class="text-white me-3">Facebook</a>
+      <a href="#" class="text-white me-3">Instagram</a>
+      <a href="#" class="text-white">Twitter</a>
+    </p>
+  </div>
+</footer>
+
+<!-- bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+<script>
+function hideAll() {
+  $("#home").hide();
+  $("#mens").hide();
+  $("#boys").hide();
+  $("#c").hide();
+  $("#c2").hide();
+  $("#c3").hide();
+  $("#c4").hide();
+  $("#c5").hide();
+  $("#c6").hide();
+  $("#c7").hide();
+  $("#c8").hide();
+  $("#c9").hide();
+  $("#c10").hide();
+  $("#c11").hide();
+  $("#c12").hide();
+  $("#c13").hide();
+  $("#c14").hide();
+  $("#c15").hide(); 
+  $("#c16").hide(); 
+  $("#form").hide();
+  $("footer").hide();
+}
+$("#hmens").click(function () {
+  hideAll();
+  $("#mens").show();
+});
+$("#hboys").click(function () {
+  hideAll();
+  $("#boys").show();
+});
+$("#rc").click(function () {
+  hideAll();
+  $("#c").show();
+});
+$("#rc1").click(function () {
+  hideAll();
+  $("#c2").show();
+});
+
+$("#rc2").click(function () {
+  hideAll();
+  $("#c2").show();
+});
+$(" #rc3").click(function () {
+  hideAll();
+  $("#c3").show();
+});
+$(" #rc4").click(function () {
+  hideAll();
+  $("#c4").show();
+});
+$(" #rc5").click(function () {
+  hideAll();
+  $("#c5").show();
+});
+$(" #rc6").click(function () {
+  hideAll();
+  $("#c6").show();
+});
+$(" #rc7").click(function () {
+  hideAll();
+  $("#c7").show();
+});
+$(" #rc8").click(function () {
+  hideAll();
+  $("#c8").show();
+});
+
+// boys
+
+$(" #rc9").click(function () {
+  hideAll();
+  $("#c9").show();
+});
+$(" #rc10").click(function () {
+  hideAll();
+  $("#c10").show();
+});
+$(" #rc11").click(function () {
+  hideAll();
+  $("#c11").show();
+});
+$(" #rc12").click(function () {
+  hideAll();
+  $("#c12").show();
+});
+$(" #rc13").click(function () {
+  hideAll();
+  $("#c13").show();
+});
+$(" #rc14").click(function () {
+  hideAll();
+  $("#c14").show();
+});
+$(" #rc15").click(function () {
+  hideAll();
+  $("#c15").show();
+});
+$(" #rc16").click(function () {
+  hideAll();
+  $("#c16").show();
+});
+
+$("#horder").click(function () {
+  hideAll();
+  $("#form").show();
+});
+
+$("#fo1").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo2").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo3").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo4").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo5").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo6").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo7").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo8").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo9").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo10").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo11").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo12").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo13").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo14").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo15").click(function () {
+  hideAll();
+  $(".f").show();
+});
+$("#fo16").click(function () {
+  hideAll();
+  $(".f").show();
+});
+
+$("#mhome").click(function(){
+  hideAll();
+  $("#home").show();
+});
+
+</script>
+
+<script>
+function order() {
+  alert("Your order is submitted successfully");
+  document.getElementById("submit").innerHTML = "Order Submitted";
+}
+</script>
+
+</body>
+</html>
